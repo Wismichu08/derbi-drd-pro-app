@@ -1,13 +1,12 @@
 {
-  "codigo": 14,
-  "nombre": "5.8",
-  "url": "https://github.com/Wismichu08/derbi-drd-pro-app/releases/download/v5.8/DERBI-DRD-PRO-5.8.apk",
-  "sha256": "7dba0957c68e0f96e3f9984fa3ce716e83b75a0fc9d55e20afe0b89f64c30b92",
+  "codigo": 15,
+  "nombre": "5.9",
+  "url": "https://github.com/Wismichu08/derbi-drd-pro-app/releases/download/v5.9/DERBI-DRD-PRO-5.9.apk",
+  "sha256": "179afc577180de52880e31d2409fb9b0ca59b39a74b8161d80259e1678db8303",
   "bytes": 14060949,
   "novedades": [
-    "Botón SOS: te ayuda si te quedas tirado y manda tu ubicación por WhatsApp",
-    "Mapa por descubrir: se enciende por donde pasas con la moto",
-    "Buzón en Ajustes: cuenta un fallo o una idea",
-    "La pestaña Rutas va más suave"
+    "Si tienes la ubicación apagada al salir de ruta, te lo dice y te deja encenderla",
+    "Actualizar la app es más seguro: si se corta, puedes volver a intentarlo",
+    "Avisos más fiables y botones que se leen bien en pantallas pequeñas"
   ]
 }
