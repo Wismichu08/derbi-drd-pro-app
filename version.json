@@ -1,0 +1,14 @@
+{
+  "codigo": 12,
+  "nombre": "5.7",
+  "url": "https://github.com/Wismichu08/derbi-drd-pro-app/releases/download/v5.7/DERBI-DRD-PRO-5.7.apk",
+  "sha256": "40491d09c5e084938a8c5c51b48a19617d8da986a86a226b25394c91076a6c97",
+  "bytes": 14011797,
+  "novedades": [
+    "La app se actualiza sola: ya no hace falta mandarte el archivo",
+    "Tu moto se ensucia y se oxida si no la cuidas",
+    "Juega el circuito con la forma de tus rutas",
+    "Te guarda dónde la has dejado aparcada",
+    "Saltos y Circuito, mucho más difíciles"
+  ]
+}
