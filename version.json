@@ -1,9 +1,9 @@
 {
-  "codigo": 12,
-  "nombre": "5.7",
-  "url": "https://github.com/Wismichu08/derbi-drd-pro-app/releases/download/v5.7/DERBI-DRD-PRO-5.7.apk",
-  "sha256": "40491d09c5e084938a8c5c51b48a19617d8da986a86a226b25394c91076a6c97",
-  "bytes": 14011797,
+  "codigo": 13,
+  "nombre": "5.7.1",
+  "url": "https://github.com/Wismichu08/derbi-drd-pro-app/releases/download/v5.7.1/DERBI-DRD-PRO-5.7.1.apk",
+  "sha256": "5246acb6e631882a9fc289a6d4375389c4f6ad21d3974961b514046d1ba2ecdc",
+  "bytes": 14011805,
   "novedades": [
     "La app se actualiza sola: ya no hace falta mandarte el archivo",
     "Tu moto se ensucia y se oxida si no la cuidas",
